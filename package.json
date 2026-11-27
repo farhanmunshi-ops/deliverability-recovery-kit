@@ -1,0 +1,29 @@
+{
+  "name": "deliverability-recovery-kit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI and GitHub Action for checking live recursive SPF (RFC 7208 10-lookup cap), DMARC enforcement, MX routing, and DKIM selectors in CI.",
+  "type": "module",
+  "bin": {
+    "dr-check": "./bin/dr-check.mjs"
+  },
+  "scripts": {
+    "check": "node ./bin/dr-check.mjs deliverabilityrecovery.com"
+  },
+  "keywords": [
+    "email-deliverability",
+    "spf",
+    "dkim",
+    "dmarc",
+    "rfc7208",
+    "rfc7489",
+    "dns",
+    "github-action"
+  ],
+  "homepage": "https://deliverabilityrecovery.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/farhanmunshi-ops/deliverability-recovery-kit.git"
+  },
+  "author": "Deliverability Recovery <audit@deliverabilityrecovery.com>",
+  "license": "MIT"
+}

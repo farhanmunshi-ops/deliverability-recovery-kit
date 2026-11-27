@@ -1,0 +1,26 @@
+name: "Deliverability Recovery DNS Guard"
+description: "Check live recursive SPF (RFC 7208 10-lookup cap), DMARC enforcement, MX, and DKIM selectors in CI to prevent email deliverability regressions."
+author: "Deliverability Recovery (https://deliverabilityrecovery.com)"
+inputs:
+  domain:
+    description: "Primary sending domain to audit (for example, company.com)"
+    required: true
+  max-spf-lookups:
+    description: "Maximum allowed recursive SPF DNS lookups (RFC 7208 hard limit is 10)"
+    required: false
+    default: "10"
+  require-dmarc-enforced:
+    description: "Fail if DMARC policy is not quarantine or reject (true/false)"
+    required: false
+    default: "false"
+runs:
+  using: "composite"
+  steps:
+    - name: Run Deliverability Recovery DNS Guard
+      shell: bash
+      run: |
+        FLAGS="--max-spf ${{ inputs.max-spf-lookups }}"
+        if [ "${{ inputs.require-dmarc-enforced }}" = "true" ]; then
+          FLAGS="$FLAGS --require-dmarc-enforced"
+        fi
+        node "${{ github.action_path }}/bin/dr-check.mjs" "${{ inputs.domain }}" $FLAGS
