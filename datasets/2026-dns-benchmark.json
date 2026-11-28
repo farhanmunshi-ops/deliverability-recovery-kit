@@ -1,0 +1,71 @@
+{
+  "title": "2026 State of B2B & E-Commerce Email Deliverability Benchmark",
+  "publisher": "Deliverability Recovery (https://deliverabilityrecovery.com/research/)",
+  "methodology": "Live Cloudflare DNS-over-HTTPS queries on 2026-11-27 with full recursive RFC 7208 SPF include:/redirect= expansion and RFC 7489 DMARC parsing.",
+  "license": "CC-BY-4.0 (attribution link to https://deliverabilityrecovery.com/research/)",
+  "summary": {
+    "scannedAt": "2026-11-27",
+    "totalAttempted": 272,
+    "liveDomainsAudited": 268,
+    "overall": {
+      "spfPermError": 12,
+      "spfPermErrorPct": 4.5,
+      "spfNearOrOver8": 70,
+      "spfNearOrOver8Pct": 26.1,
+      "missingSpf": 5,
+      "missingDmarc": 6,
+      "missingDmarcPct": 2.2,
+      "dmarcNone": 47,
+      "dmarcNonePct": 17.5,
+      "dmarcQuarantine": 100,
+      "dmarcQuarantinePct": 37.3,
+      "dmarcReject": 114,
+      "dmarcRejectPct": 42.5,
+      "dmarcNoRua": 22,
+      "dmarcNoRuaPct": 8.2,
+      "mixedRootEsps3Plus": 142,
+      "mixedRootEsps3PlusPct": 53,
+      "hasBimi": 82,
+      "hasBimiPct": 30.6,
+      "hasMtaSts": 24,
+      "hasMtaStsPct": 9,
+      "anyCriticalGap": 64,
+      "anyCriticalGapPct": 23.9
+    },
+    "byVertical": {
+      "B2B SaaS": {
+        "count": 123,
+        "spfPermError": 4,
+        "spfPermErrorPct": 3.3,
+        "spfNearOrOver8Pct": 22.8,
+        "missingDmarcPct": 0.8,
+        "dmarcNonePct": 6.5,
+        "dmarcEnforcedPct": 92.7,
+        "mixedRootEsps3PlusPct": 58.5,
+        "hasBimiPct": 37.4
+      },
+      "E-Commerce & DTC": {
+        "count": 107,
+        "spfPermError": 6,
+        "spfPermErrorPct": 5.6,
+        "spfNearOrOver8Pct": 32.7,
+        "missingDmarcPct": 2.8,
+        "dmarcNonePct": 25.2,
+        "dmarcEnforcedPct": 72,
+        "mixedRootEsps3PlusPct": 51.4,
+        "hasBimiPct": 27.1
+      },
+      "B2B Services & Agencies": {
+        "count": 38,
+        "spfPermError": 2,
+        "spfPermErrorPct": 5.3,
+        "spfNearOrOver8Pct": 18.4,
+        "missingDmarcPct": 5.3,
+        "dmarcNonePct": 31.6,
+        "dmarcEnforcedPct": 60.5,
+        "mixedRootEsps3PlusPct": 39.5,
+        "hasBimiPct": 18.4
+      }
+    }
+  }
+}

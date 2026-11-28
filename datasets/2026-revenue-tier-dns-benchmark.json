@@ -1,0 +1,1353 @@
+{
+  "measuredAt": "2026-11-28T02:17:56.803Z",
+  "measuredDate": "2026-11-27",
+  "methodology": "Live recursive Cloudflare DNS-over-HTTPS (RFC 7208 SPF include/redirect expansion, RFC 7489 DMARC, BIMI, MTA-STS) queried across unique first-party business domains belonging to an anonymized cohort of $50K+ annual online businesses, bucketed strictly by verified 12-month settled revenue tier, delivery model, and vertical (minimum k >= 15 domains per published row; all domain and brand names discarded).",
+  "candidateDomainsAttempted": 1118,
+  "liveDomainsAudited": 1018,
+  "overall": {
+    "domains": 1018,
+    "spfMissingPct": 18.2,
+    "spfGe8Pct": 4.2,
+    "spfPermErrorPct": 2.2,
+    "spfPermErrorCount": 22,
+    "dmarcMissingPct": 24.3,
+    "dmarcNonePct": 43.4,
+    "dmarcEnforcedPct": 29.5,
+    "dmarcUnenforcedPct": 70.5,
+    "dmarcNoRuaPct": 27.7,
+    "mixed3EspsPct": 4.7,
+    "bimiPct": 1.9,
+    "mtaStsPct": 0.3,
+    "anyAuthGapPct": 75.2,
+    "topEsps": [
+      {
+        "esp": "Google Workspace",
+        "count": 521,
+        "pct": 51.2
+      },
+      {
+        "esp": "Microsoft 365",
+        "count": 126,
+        "pct": 12.4
+      },
+      {
+        "esp": "Mailgun",
+        "count": 93,
+        "pct": 9.1
+      },
+      {
+        "esp": "SendGrid",
+        "count": 55,
+        "pct": 5.4
+      },
+      {
+        "esp": "GoHighLevel / LeadConnector",
+        "count": 33,
+        "pct": 3.2
+      },
+      {
+        "esp": "HubSpot",
+        "count": 25,
+        "pct": 2.5
+      },
+      {
+        "esp": "Zendesk",
+        "count": 13,
+        "pct": 1.3
+      },
+      {
+        "esp": "Amazon SES",
+        "count": 10,
+        "pct": 1
+      }
+    ]
+  },
+  "byRevenueTier": [
+    {
+      "tier": "$50K–$250K",
+      "domains": 610,
+      "spfMissingPct": 18,
+      "spfGe8Pct": 2.5,
+      "spfPermErrorPct": 1.6,
+      "spfPermErrorCount": 10,
+      "dmarcMissingPct": 26.7,
+      "dmarcNonePct": 41.3,
+      "dmarcEnforcedPct": 29,
+      "dmarcUnenforcedPct": 71,
+      "dmarcNoRuaPct": 26.9,
+      "mixed3EspsPct": 2.5,
+      "bimiPct": 1.6,
+      "mtaStsPct": 0.2,
+      "anyAuthGapPct": 75.2,
+      "topEsps": [
+        {
+          "esp": "Google Workspace",
+          "count": 299,
+          "pct": 49
+        },
+        {
+          "esp": "Microsoft 365",
+          "count": 80,
+          "pct": 13.1
+        },
+        {
+          "esp": "Mailgun",
+          "count": 43,
+          "pct": 7
+        },
+        {
+          "esp": "SendGrid",
+          "count": 23,
+          "pct": 3.8
+        },
+        {
+          "esp": "GoHighLevel / LeadConnector",
+          "count": 20,
+          "pct": 3.3
+        },
+        {
+          "esp": "HubSpot",
+          "count": 8,
+          "pct": 1.3
+        },
+        {
+          "esp": "Amazon SES",
+          "count": 7,
+          "pct": 1.1
+        },
+        {
+          "esp": "Zendesk",
+          "count": 6,
+          "pct": 1
+        }
+      ]
+    },
+    {
+      "tier": "$250K–$1M",
+      "domains": 297,
+      "spfMissingPct": 18.5,
+      "spfGe8Pct": 5.4,
+      "spfPermErrorPct": 2.4,
+      "spfPermErrorCount": 7,
+      "dmarcMissingPct": 22.2,
+      "dmarcNonePct": 46.1,
+      "dmarcEnforcedPct": 29.3,
+      "dmarcUnenforcedPct": 70.7,
+      "dmarcNoRuaPct": 30,
+      "mixed3EspsPct": 6.1,
+      "bimiPct": 1.7,
+      "mtaStsPct": 0.3,
+      "anyAuthGapPct": 75.8,
+      "topEsps": [
+        {
+          "esp": "Google Workspace",
+          "count": 160,
+          "pct": 53.9
+        },
+        {
+          "esp": "Mailgun",
+          "count": 35,
+          "pct": 11.8
+        },
+        {
+          "esp": "Microsoft 365",
+          "count": 35,
+          "pct": 11.8
+        },
+        {
+          "esp": "SendGrid",
+          "count": 19,
+          "pct": 6.4
+        },
+        {
+          "esp": "GoHighLevel / LeadConnector",
+          "count": 10,
+          "pct": 3.4
+        },
+        {
+          "esp": "HubSpot",
+          "count": 8,
+          "pct": 2.7
+        },
+        {
+          "esp": "Zoho Mail",
+          "count": 3,
+          "pct": 1
+        },
+        {
+          "esp": "Zendesk",
+          "count": 3,
+          "pct": 1
+        }
+      ]
+    },
+    {
+      "tier": "$1M+",
+      "domains": 111,
+      "spfMissingPct": 18,
+      "spfGe8Pct": 10.8,
+      "spfPermErrorPct": 4.5,
+      "spfPermErrorCount": 5,
+      "dmarcMissingPct": 16.2,
+      "dmarcNonePct": 47.7,
+      "dmarcEnforcedPct": 32.4,
+      "dmarcUnenforcedPct": 67.6,
+      "dmarcNoRuaPct": 26.1,
+      "mixed3EspsPct": 13.5,
+      "bimiPct": 3.6,
+      "mtaStsPct": 0.9,
+      "anyAuthGapPct": 73.9,
+      "topEsps": [
+        {
+          "esp": "Google Workspace",
+          "count": 62,
+          "pct": 55.9
+        },
+        {
+          "esp": "Mailgun",
+          "count": 15,
+          "pct": 13.5
+        },
+        {
+          "esp": "SendGrid",
+          "count": 13,
+          "pct": 11.7
+        },
+        {
+          "esp": "Microsoft 365",
+          "count": 11,
+          "pct": 9.9
+        },
+        {
+          "esp": "HubSpot",
+          "count": 9,
+          "pct": 8.1
+        },
+        {
+          "esp": "Zendesk",
+          "count": 4,
+          "pct": 3.6
+        },
+        {
+          "esp": "Zoho Mail",
+          "count": 3,
+          "pct": 2.7
+        },
+        {
+          "esp": "GoHighLevel / LeadConnector",
+          "count": 3,
+          "pct": 2.7
+        }
+      ]
+    }
+  ],
+  "byDeliveryModel": [
+    {
+      "code": "COACH",
+      "label": "Coaching & education",
+      "domains": 483,
+      "spfMissingPct": 17.6,
+      "spfGe8Pct": 3.9,
+      "spfPermErrorPct": 2.5,
+      "spfPermErrorCount": 12,
+      "dmarcMissingPct": 22.8,
+      "dmarcNonePct": 44.3,
+      "dmarcEnforcedPct": 29.4,
+      "dmarcUnenforcedPct": 70.6,
+      "dmarcNoRuaPct": 30.8,
+      "mixed3EspsPct": 5.4,
+      "bimiPct": 1.9,
+      "mtaStsPct": 0.4,
+      "anyAuthGapPct": 76,
+      "topEsps": [
+        {
+          "esp": "Google Workspace",
+          "count": 249,
+          "pct": 51.6
+        },
+        {
+          "esp": "Microsoft 365",
+          "count": 60,
+          "pct": 12.4
+        },
+        {
+          "esp": "Mailgun",
+          "count": 44,
+          "pct": 9.1
+        },
+        {
+          "esp": "SendGrid",
+          "count": 32,
+          "pct": 6.6
+        },
+        {
+          "esp": "GoHighLevel / LeadConnector",
+          "count": 18,
+          "pct": 3.7
+        },
+        {
+          "esp": "HubSpot",
+          "count": 17,
+          "pct": 3.5
+        },
+        {
+          "esp": "Zendesk",
+          "count": 7,
+          "pct": 1.4
+        },
+        {
+          "esp": "Zoho Mail",
+          "count": 4,
+          "pct": 0.8
+        }
+      ]
+    },
+    {
+      "code": "DFY",
+      "label": "Done-for-you service",
+      "domains": 316,
+      "spfMissingPct": 20.3,
+      "spfGe8Pct": 1.9,
+      "spfPermErrorPct": 1.6,
+      "spfPermErrorCount": 5,
+      "dmarcMissingPct": 30.1,
+      "dmarcNonePct": 37.7,
+      "dmarcEnforcedPct": 29.4,
+      "dmarcUnenforcedPct": 70.6,
+      "dmarcNoRuaPct": 24.1,
+      "mixed3EspsPct": 1.6,
+      "bimiPct": 1.3,
+      "mtaStsPct": 0.3,
+      "anyAuthGapPct": 74.7,
+      "topEsps": [
+        {
+          "esp": "Google Workspace",
+          "count": 152,
+          "pct": 48.1
+        },
+        {
+          "esp": "Microsoft 365",
+          "count": 37,
+          "pct": 11.7
+        },
+        {
+          "esp": "Mailgun",
+          "count": 18,
+          "pct": 5.7
+        },
+        {
+          "esp": "SendGrid",
+          "count": 11,
+          "pct": 3.5
+        },
+        {
+          "esp": "GoHighLevel / LeadConnector",
+          "count": 9,
+          "pct": 2.8
+        },
+        {
+          "esp": "HubSpot",
+          "count": 5,
+          "pct": 1.6
+        },
+        {
+          "esp": "Zoho Mail",
+          "count": 4,
+          "pct": 1.3
+        },
+        {
+          "esp": "Zendesk",
+          "count": 3,
+          "pct": 0.9
+        }
+      ]
+    },
+    {
+      "code": "PRODUCT",
+      "label": "Software, product & access",
+      "domains": 106,
+      "spfMissingPct": 15.1,
+      "spfGe8Pct": 13.2,
+      "spfPermErrorPct": 2.8,
+      "spfPermErrorCount": 3,
+      "dmarcMissingPct": 16,
+      "dmarcNonePct": 46.2,
+      "dmarcEnforcedPct": 35.8,
+      "dmarcUnenforcedPct": 64.2,
+      "dmarcNoRuaPct": 22.6,
+      "mixed3EspsPct": 11.3,
+      "bimiPct": 3.8,
+      "mtaStsPct": 0,
+      "anyAuthGapPct": 67.9,
+      "topEsps": [
+        {
+          "esp": "Google Workspace",
+          "count": 56,
+          "pct": 52.8
+        },
+        {
+          "esp": "Mailgun",
+          "count": 20,
+          "pct": 18.9
+        },
+        {
+          "esp": "Microsoft 365",
+          "count": 18,
+          "pct": 17
+        },
+        {
+          "esp": "SendGrid",
+          "count": 9,
+          "pct": 8.5
+        },
+        {
+          "esp": "Amazon SES",
+          "count": 5,
+          "pct": 4.7
+        },
+        {
+          "esp": "HubSpot",
+          "count": 2,
+          "pct": 1.9
+        },
+        {
+          "esp": "Zendesk",
+          "count": 2,
+          "pct": 1.9
+        },
+        {
+          "esp": "Intercom",
+          "count": 1,
+          "pct": 0.9
+        }
+      ]
+    },
+    {
+      "code": "MIXED",
+      "label": "Mixed (DFY + coaching/product)",
+      "domains": 58,
+      "spfMissingPct": 17.2,
+      "spfGe8Pct": 3.4,
+      "spfPermErrorPct": 3.4,
+      "spfPermErrorCount": 2,
+      "dmarcMissingPct": 17.2,
+      "dmarcNonePct": 53.4,
+      "dmarcEnforcedPct": 29.3,
+      "dmarcUnenforcedPct": 70.7,
+      "dmarcNoRuaPct": 29.3,
+      "mixed3EspsPct": 6.9,
+      "bimiPct": 1.7,
+      "mtaStsPct": 0,
+      "anyAuthGapPct": 77.6,
+      "topEsps": [
+        {
+          "esp": "Google Workspace",
+          "count": 33,
+          "pct": 56.9
+        },
+        {
+          "esp": "Mailgun",
+          "count": 8,
+          "pct": 13.8
+        },
+        {
+          "esp": "Microsoft 365",
+          "count": 7,
+          "pct": 12.1
+        },
+        {
+          "esp": "GoHighLevel / LeadConnector",
+          "count": 4,
+          "pct": 6.9
+        },
+        {
+          "esp": "HubSpot",
+          "count": 1,
+          "pct": 1.7
+        },
+        {
+          "esp": "SendGrid",
+          "count": 1,
+          "pct": 1.7
+        },
+        {
+          "esp": "Zoho Mail",
+          "count": 1,
+          "pct": 1.7
+        }
+      ]
+    },
+    {
+      "code": "LEADS",
+      "label": "Leads & pay-per-result",
+      "domains": 55,
+      "spfMissingPct": 18.2,
+      "spfGe8Pct": 3.6,
+      "spfPermErrorPct": 0,
+      "spfPermErrorCount": 0,
+      "dmarcMissingPct": 27.3,
+      "dmarcNonePct": 52.7,
+      "dmarcEnforcedPct": 18.2,
+      "dmarcUnenforcedPct": 81.8,
+      "dmarcNoRuaPct": 29.1,
+      "mixed3EspsPct": 1.8,
+      "bimiPct": 1.8,
+      "mtaStsPct": 0,
+      "anyAuthGapPct": 83.6,
+      "topEsps": [
+        {
+          "esp": "Google Workspace",
+          "count": 31,
+          "pct": 56.4
+        },
+        {
+          "esp": "Microsoft 365",
+          "count": 4,
+          "pct": 7.3
+        },
+        {
+          "esp": "Mailgun",
+          "count": 3,
+          "pct": 5.5
+        },
+        {
+          "esp": "SendGrid",
+          "count": 2,
+          "pct": 3.6
+        },
+        {
+          "esp": "Zendesk",
+          "count": 1,
+          "pct": 1.8
+        },
+        {
+          "esp": "GoHighLevel / LeadConnector",
+          "count": 1,
+          "pct": 1.8
+        }
+      ]
+    }
+  ],
+  "byNiche": [
+    {
+      "code": "AGENCY",
+      "label": "Marketing agency & DFY marketing",
+      "domains": 159,
+      "spfMissingPct": 20.1,
+      "spfGe8Pct": 0.6,
+      "spfPermErrorPct": 0.6,
+      "spfPermErrorCount": 1,
+      "dmarcMissingPct": 29.6,
+      "dmarcNonePct": 40.9,
+      "dmarcEnforcedPct": 28.3,
+      "dmarcUnenforcedPct": 71.7,
+      "dmarcNoRuaPct": 23.3,
+      "mixed3EspsPct": 1.9,
+      "bimiPct": 0.6,
+      "mtaStsPct": 0.6,
+      "anyAuthGapPct": 76.1,
+      "topEsps": [
+        {
+          "esp": "Google Workspace",
+          "count": 92,
+          "pct": 57.9
+        },
+        {
+          "esp": "Microsoft 365",
+          "count": 11,
+          "pct": 6.9
+        },
+        {
+          "esp": "Mailgun",
+          "count": 9,
+          "pct": 5.7
+        },
+        {
+          "esp": "SendGrid",
+          "count": 6,
+          "pct": 3.8
+        },
+        {
+          "esp": "GoHighLevel / LeadConnector",
+          "count": 5,
+          "pct": 3.1
+        },
+        {
+          "esp": "Zoho Mail",
+          "count": 2,
+          "pct": 1.3
+        },
+        {
+          "esp": "Amazon SES",
+          "count": 1,
+          "pct": 0.6
+        }
+      ]
+    },
+    {
+      "code": "BIZCOACH",
+      "label": "General business coaching",
+      "domains": 133,
+      "spfMissingPct": 19.5,
+      "spfGe8Pct": 1.5,
+      "spfPermErrorPct": 3.8,
+      "spfPermErrorCount": 5,
+      "dmarcMissingPct": 21.8,
+      "dmarcNonePct": 44.4,
+      "dmarcEnforcedPct": 28.6,
+      "dmarcUnenforcedPct": 71.4,
+      "dmarcNoRuaPct": 36.1,
+      "mixed3EspsPct": 3.8,
+      "bimiPct": 2.3,
+      "mtaStsPct": 0.8,
+      "anyAuthGapPct": 78.2,
+      "topEsps": [
+        {
+          "esp": "Google Workspace",
+          "count": 61,
+          "pct": 45.9
+        },
+        {
+          "esp": "Microsoft 365",
+          "count": 21,
+          "pct": 15.8
+        },
+        {
+          "esp": "SendGrid",
+          "count": 8,
+          "pct": 6
+        },
+        {
+          "esp": "Mailgun",
+          "count": 8,
+          "pct": 6
+        },
+        {
+          "esp": "HubSpot",
+          "count": 4,
+          "pct": 3
+        },
+        {
+          "esp": "GoHighLevel / LeadConnector",
+          "count": 2,
+          "pct": 1.5
+        },
+        {
+          "esp": "Zendesk",
+          "count": 1,
+          "pct": 0.8
+        },
+        {
+          "esp": "Zoho Mail",
+          "count": 1,
+          "pct": 0.8
+        }
+      ]
+    },
+    {
+      "code": "TRADING",
+      "label": "Trading, crypto & prop firms",
+      "domains": 106,
+      "spfMissingPct": 19.8,
+      "spfGe8Pct": 11.3,
+      "spfPermErrorPct": 2.8,
+      "spfPermErrorCount": 3,
+      "dmarcMissingPct": 20.8,
+      "dmarcNonePct": 50,
+      "dmarcEnforcedPct": 27.4,
+      "dmarcUnenforcedPct": 72.6,
+      "dmarcNoRuaPct": 26.4,
+      "mixed3EspsPct": 10.4,
+      "bimiPct": 1.9,
+      "mtaStsPct": 0,
+      "anyAuthGapPct": 80.2,
+      "topEsps": [
+        {
+          "esp": "Google Workspace",
+          "count": 43,
+          "pct": 40.6
+        },
+        {
+          "esp": "Mailgun",
+          "count": 20,
+          "pct": 18.9
+        },
+        {
+          "esp": "Microsoft 365",
+          "count": 19,
+          "pct": 17.9
+        },
+        {
+          "esp": "SendGrid",
+          "count": 9,
+          "pct": 8.5
+        },
+        {
+          "esp": "GoHighLevel / LeadConnector",
+          "count": 4,
+          "pct": 3.8
+        },
+        {
+          "esp": "HubSpot",
+          "count": 3,
+          "pct": 2.8
+        },
+        {
+          "esp": "Brevo",
+          "count": 1,
+          "pct": 0.9
+        },
+        {
+          "esp": "Amazon SES",
+          "count": 1,
+          "pct": 0.9
+        }
+      ]
+    },
+    {
+      "code": "ECOM",
+      "label": "E-commerce & Amazon programs",
+      "domains": 65,
+      "spfMissingPct": 16.9,
+      "spfGe8Pct": 6.2,
+      "spfPermErrorPct": 3.1,
+      "spfPermErrorCount": 2,
+      "dmarcMissingPct": 27.7,
+      "dmarcNonePct": 38.5,
+      "dmarcEnforcedPct": 29.2,
+      "dmarcUnenforcedPct": 70.8,
+      "dmarcNoRuaPct": 24.6,
+      "mixed3EspsPct": 4.6,
+      "bimiPct": 1.5,
+      "mtaStsPct": 1.5,
+      "anyAuthGapPct": 75.4,
+      "topEsps": [
+        {
+          "esp": "Google Workspace",
+          "count": 34,
+          "pct": 52.3
+        },
+        {
+          "esp": "SendGrid",
+          "count": 6,
+          "pct": 9.2
+        },
+        {
+          "esp": "Mailgun",
+          "count": 6,
+          "pct": 9.2
+        },
+        {
+          "esp": "Microsoft 365",
+          "count": 6,
+          "pct": 9.2
+        },
+        {
+          "esp": "GoHighLevel / LeadConnector",
+          "count": 2,
+          "pct": 3.1
+        },
+        {
+          "esp": "Zoho Mail",
+          "count": 1,
+          "pct": 1.5
+        },
+        {
+          "esp": "HubSpot",
+          "count": 1,
+          "pct": 1.5
+        },
+        {
+          "esp": "Amazon SES",
+          "count": 1,
+          "pct": 1.5
+        }
+      ]
+    },
+    {
+      "code": "OTHER",
+      "label": "Other / specialized",
+      "domains": 61,
+      "spfMissingPct": 19.7,
+      "spfGe8Pct": 3.3,
+      "spfPermErrorPct": 1.6,
+      "spfPermErrorCount": 1,
+      "dmarcMissingPct": 23,
+      "dmarcNonePct": 47.5,
+      "dmarcEnforcedPct": 24.6,
+      "dmarcUnenforcedPct": 75.4,
+      "dmarcNoRuaPct": 24.6,
+      "mixed3EspsPct": 6.6,
+      "bimiPct": 3.3,
+      "mtaStsPct": 0,
+      "anyAuthGapPct": 78.7,
+      "topEsps": [
+        {
+          "esp": "Google Workspace",
+          "count": 31,
+          "pct": 50.8
+        },
+        {
+          "esp": "Microsoft 365",
+          "count": 6,
+          "pct": 9.8
+        },
+        {
+          "esp": "Mailgun",
+          "count": 5,
+          "pct": 8.2
+        },
+        {
+          "esp": "HubSpot",
+          "count": 5,
+          "pct": 8.2
+        },
+        {
+          "esp": "Zendesk",
+          "count": 3,
+          "pct": 4.9
+        },
+        {
+          "esp": "SendGrid",
+          "count": 3,
+          "pct": 4.9
+        },
+        {
+          "esp": "Zoho Mail",
+          "count": 2,
+          "pct": 3.3
+        },
+        {
+          "esp": "Amazon SES",
+          "count": 2,
+          "pct": 3.3
+        }
+      ]
+    },
+    {
+      "code": "HEALTH",
+      "label": "Health, fitness & clinics",
+      "domains": 58,
+      "spfMissingPct": 10.3,
+      "spfGe8Pct": 6.9,
+      "spfPermErrorPct": 6.9,
+      "spfPermErrorCount": 4,
+      "dmarcMissingPct": 22.4,
+      "dmarcNonePct": 41.4,
+      "dmarcEnforcedPct": 32.8,
+      "dmarcUnenforcedPct": 67.2,
+      "dmarcNoRuaPct": 20.7,
+      "mixed3EspsPct": 8.6,
+      "bimiPct": 1.7,
+      "mtaStsPct": 0,
+      "anyAuthGapPct": 69,
+      "topEsps": [
+        {
+          "esp": "Google Workspace",
+          "count": 39,
+          "pct": 67.2
+        },
+        {
+          "esp": "Mailgun",
+          "count": 8,
+          "pct": 13.8
+        },
+        {
+          "esp": "Microsoft 365",
+          "count": 7,
+          "pct": 12.1
+        },
+        {
+          "esp": "Zendesk",
+          "count": 3,
+          "pct": 5.2
+        },
+        {
+          "esp": "SendGrid",
+          "count": 2,
+          "pct": 3.4
+        },
+        {
+          "esp": "Amazon SES",
+          "count": 2,
+          "pct": 3.4
+        },
+        {
+          "esp": "GoHighLevel / LeadConnector",
+          "count": 2,
+          "pct": 3.4
+        },
+        {
+          "esp": "HubSpot",
+          "count": 1,
+          "pct": 1.7
+        }
+      ]
+    },
+    {
+      "code": "RE",
+      "label": "Real estate investing",
+      "domains": 56,
+      "spfMissingPct": 17.9,
+      "spfGe8Pct": 0,
+      "spfPermErrorPct": 3.6,
+      "spfPermErrorCount": 2,
+      "dmarcMissingPct": 28.6,
+      "dmarcNonePct": 39.3,
+      "dmarcEnforcedPct": 26.8,
+      "dmarcUnenforcedPct": 73.2,
+      "dmarcNoRuaPct": 28.6,
+      "mixed3EspsPct": 3.6,
+      "bimiPct": 1.8,
+      "mtaStsPct": 0,
+      "anyAuthGapPct": 76.8,
+      "topEsps": [
+        {
+          "esp": "Google Workspace",
+          "count": 25,
+          "pct": 44.6
+        },
+        {
+          "esp": "Microsoft 365",
+          "count": 9,
+          "pct": 16.1
+        },
+        {
+          "esp": "Mailgun",
+          "count": 8,
+          "pct": 14.3
+        },
+        {
+          "esp": "GoHighLevel / LeadConnector",
+          "count": 5,
+          "pct": 8.9
+        },
+        {
+          "esp": "HubSpot",
+          "count": 4,
+          "pct": 7.1
+        },
+        {
+          "esp": "SendGrid",
+          "count": 2,
+          "pct": 3.6
+        },
+        {
+          "esp": "Zendesk",
+          "count": 1,
+          "pct": 1.8
+        }
+      ]
+    },
+    {
+      "code": "LOCALLEAD",
+      "label": "Local-service & insurance lead gen",
+      "domains": 56,
+      "spfMissingPct": 17.9,
+      "spfGe8Pct": 3.6,
+      "spfPermErrorPct": 0,
+      "spfPermErrorCount": 0,
+      "dmarcMissingPct": 28.6,
+      "dmarcNonePct": 48.2,
+      "dmarcEnforcedPct": 23.2,
+      "dmarcUnenforcedPct": 76.8,
+      "dmarcNoRuaPct": 26.8,
+      "mixed3EspsPct": 1.8,
+      "bimiPct": 1.8,
+      "mtaStsPct": 0,
+      "anyAuthGapPct": 80.4,
+      "topEsps": [
+        {
+          "esp": "Google Workspace",
+          "count": 34,
+          "pct": 60.7
+        },
+        {
+          "esp": "Mailgun",
+          "count": 4,
+          "pct": 7.1
+        },
+        {
+          "esp": "Microsoft 365",
+          "count": 3,
+          "pct": 5.4
+        },
+        {
+          "esp": "Zendesk",
+          "count": 1,
+          "pct": 1.8
+        },
+        {
+          "esp": "GoHighLevel / LeadConnector",
+          "count": 1,
+          "pct": 1.8
+        },
+        {
+          "esp": "SendGrid",
+          "count": 1,
+          "pct": 1.8
+        }
+      ]
+    },
+    {
+      "code": "AI",
+      "label": "AI, automation & software",
+      "domains": 49,
+      "spfMissingPct": 14.3,
+      "spfGe8Pct": 4.1,
+      "spfPermErrorPct": 0,
+      "spfPermErrorCount": 0,
+      "dmarcMissingPct": 16.3,
+      "dmarcNonePct": 36.7,
+      "dmarcEnforcedPct": 44.9,
+      "dmarcUnenforcedPct": 55.1,
+      "dmarcNoRuaPct": 24.5,
+      "mixed3EspsPct": 6.1,
+      "bimiPct": 4.1,
+      "mtaStsPct": 0,
+      "anyAuthGapPct": 55.1,
+      "topEsps": [
+        {
+          "esp": "Google Workspace",
+          "count": 28,
+          "pct": 57.1
+        },
+        {
+          "esp": "Mailgun",
+          "count": 6,
+          "pct": 12.2
+        },
+        {
+          "esp": "Microsoft 365",
+          "count": 4,
+          "pct": 8.2
+        },
+        {
+          "esp": "Amazon SES",
+          "count": 3,
+          "pct": 6.1
+        },
+        {
+          "esp": "GoHighLevel / LeadConnector",
+          "count": 2,
+          "pct": 4.1
+        },
+        {
+          "esp": "SendGrid",
+          "count": 2,
+          "pct": 4.1
+        },
+        {
+          "esp": "Postmark",
+          "count": 1,
+          "pct": 2
+        },
+        {
+          "esp": "Zoho Mail",
+          "count": 1,
+          "pct": 2
+        }
+      ]
+    },
+    {
+      "code": "CREATOR",
+      "label": "Creator monetization",
+      "domains": 45,
+      "spfMissingPct": 35.6,
+      "spfGe8Pct": 4.4,
+      "spfPermErrorPct": 0,
+      "spfPermErrorCount": 0,
+      "dmarcMissingPct": 17.8,
+      "dmarcNonePct": 57.8,
+      "dmarcEnforcedPct": 22.2,
+      "dmarcUnenforcedPct": 77.8,
+      "dmarcNoRuaPct": 37.8,
+      "mixed3EspsPct": 4.4,
+      "bimiPct": 0,
+      "mtaStsPct": 0,
+      "anyAuthGapPct": 86.7,
+      "topEsps": [
+        {
+          "esp": "Google Workspace",
+          "count": 18,
+          "pct": 40
+        },
+        {
+          "esp": "Microsoft 365",
+          "count": 5,
+          "pct": 11.1
+        },
+        {
+          "esp": "Mailgun",
+          "count": 3,
+          "pct": 6.7
+        },
+        {
+          "esp": "GoHighLevel / LeadConnector",
+          "count": 3,
+          "pct": 6.7
+        },
+        {
+          "esp": "SendGrid",
+          "count": 1,
+          "pct": 2.2
+        },
+        {
+          "esp": "Kit (ConvertKit)",
+          "count": 1,
+          "pct": 2.2
+        },
+        {
+          "esp": "Zendesk",
+          "count": 1,
+          "pct": 2.2
+        }
+      ]
+    },
+    {
+      "code": "CREDIT",
+      "label": "Credit repair & tradelines",
+      "domains": 43,
+      "spfMissingPct": 16.3,
+      "spfGe8Pct": 7,
+      "spfPermErrorPct": 2.3,
+      "spfPermErrorCount": 1,
+      "dmarcMissingPct": 48.8,
+      "dmarcNonePct": 25.6,
+      "dmarcEnforcedPct": 25.6,
+      "dmarcUnenforcedPct": 74.4,
+      "dmarcNoRuaPct": 18.6,
+      "mixed3EspsPct": 0,
+      "bimiPct": 2.3,
+      "mtaStsPct": 0,
+      "anyAuthGapPct": 81.4,
+      "topEsps": [
+        {
+          "esp": "Google Workspace",
+          "count": 17,
+          "pct": 39.5
+        },
+        {
+          "esp": "Microsoft 365",
+          "count": 10,
+          "pct": 23.3
+        },
+        {
+          "esp": "SendGrid",
+          "count": 2,
+          "pct": 4.7
+        },
+        {
+          "esp": "Mailgun",
+          "count": 2,
+          "pct": 4.7
+        },
+        {
+          "esp": "Mandrill",
+          "count": 1,
+          "pct": 2.3
+        },
+        {
+          "esp": "GoHighLevel / LeadConnector",
+          "count": 1,
+          "pct": 2.3
+        }
+      ]
+    },
+    {
+      "code": "FUNDING",
+      "label": "Business funding & credit",
+      "domains": 37,
+      "spfMissingPct": 16.2,
+      "spfGe8Pct": 2.7,
+      "spfPermErrorPct": 2.7,
+      "spfPermErrorCount": 1,
+      "dmarcMissingPct": 29.7,
+      "dmarcNonePct": 37.8,
+      "dmarcEnforcedPct": 32.4,
+      "dmarcUnenforcedPct": 67.6,
+      "dmarcNoRuaPct": 29.7,
+      "mixed3EspsPct": 2.7,
+      "bimiPct": 2.7,
+      "mtaStsPct": 0,
+      "anyAuthGapPct": 70.3,
+      "topEsps": [
+        {
+          "esp": "Google Workspace",
+          "count": 16,
+          "pct": 43.2
+        },
+        {
+          "esp": "Microsoft 365",
+          "count": 5,
+          "pct": 13.5
+        },
+        {
+          "esp": "HubSpot",
+          "count": 2,
+          "pct": 5.4
+        },
+        {
+          "esp": "GoHighLevel / LeadConnector",
+          "count": 1,
+          "pct": 2.7
+        },
+        {
+          "esp": "SendGrid",
+          "count": 1,
+          "pct": 2.7
+        },
+        {
+          "esp": "Zendesk",
+          "count": 1,
+          "pct": 2.7
+        }
+      ]
+    },
+    {
+      "code": "SALES",
+      "label": "Sales training & remote closing",
+      "domains": 37,
+      "spfMissingPct": 16.2,
+      "spfGe8Pct": 2.7,
+      "spfPermErrorPct": 5.4,
+      "spfPermErrorCount": 2,
+      "dmarcMissingPct": 27,
+      "dmarcNonePct": 40.5,
+      "dmarcEnforcedPct": 27,
+      "dmarcUnenforcedPct": 73,
+      "dmarcNoRuaPct": 24.3,
+      "mixed3EspsPct": 2.7,
+      "bimiPct": 0,
+      "mtaStsPct": 0,
+      "anyAuthGapPct": 78.4,
+      "topEsps": [
+        {
+          "esp": "Google Workspace",
+          "count": 20,
+          "pct": 54.1
+        },
+        {
+          "esp": "Microsoft 365",
+          "count": 3,
+          "pct": 8.1
+        },
+        {
+          "esp": "SendGrid",
+          "count": 2,
+          "pct": 5.4
+        },
+        {
+          "esp": "HubSpot",
+          "count": 1,
+          "pct": 2.7
+        },
+        {
+          "esp": "Mailgun",
+          "count": 1,
+          "pct": 2.7
+        },
+        {
+          "esp": "Postmark",
+          "count": 1,
+          "pct": 2.7
+        }
+      ]
+    },
+    {
+      "code": "AGENCYEDU",
+      "label": "Agency training (SMMA / AI agency)",
+      "domains": 31,
+      "spfMissingPct": 9.7,
+      "spfGe8Pct": 0,
+      "spfPermErrorPct": 0,
+      "spfPermErrorCount": 0,
+      "dmarcMissingPct": 9.7,
+      "dmarcNonePct": 58.1,
+      "dmarcEnforcedPct": 32.3,
+      "dmarcUnenforcedPct": 67.7,
+      "dmarcNoRuaPct": 45.2,
+      "mixed3EspsPct": 3.2,
+      "bimiPct": 0,
+      "mtaStsPct": 0,
+      "anyAuthGapPct": 71,
+      "topEsps": [
+        {
+          "esp": "Google Workspace",
+          "count": 19,
+          "pct": 61.3
+        },
+        {
+          "esp": "SendGrid",
+          "count": 3,
+          "pct": 9.7
+        },
+        {
+          "esp": "Microsoft 365",
+          "count": 1,
+          "pct": 3.2
+        },
+        {
+          "esp": "Mailgun",
+          "count": 1,
+          "pct": 3.2
+        },
+        {
+          "esp": "GoHighLevel / LeadConnector",
+          "count": 1,
+          "pct": 3.2
+        }
+      ]
+    },
+    {
+      "code": "MINDSET",
+      "label": "Mindset & life coaching",
+      "domains": 30,
+      "spfMissingPct": 26.7,
+      "spfGe8Pct": 10,
+      "spfPermErrorPct": 0,
+      "spfPermErrorCount": 0,
+      "dmarcMissingPct": 16.7,
+      "dmarcNonePct": 46.7,
+      "dmarcEnforcedPct": 36.7,
+      "dmarcUnenforcedPct": 63.3,
+      "dmarcNoRuaPct": 26.7,
+      "mixed3EspsPct": 6.7,
+      "bimiPct": 0,
+      "mtaStsPct": 0,
+      "anyAuthGapPct": 70,
+      "topEsps": [
+        {
+          "esp": "Google Workspace",
+          "count": 13,
+          "pct": 43.3
+        },
+        {
+          "esp": "Microsoft 365",
+          "count": 7,
+          "pct": 23.3
+        },
+        {
+          "esp": "Mailgun",
+          "count": 5,
+          "pct": 16.7
+        },
+        {
+          "esp": "GoHighLevel / LeadConnector",
+          "count": 2,
+          "pct": 6.7
+        },
+        {
+          "esp": "HubSpot",
+          "count": 1,
+          "pct": 3.3
+        },
+        {
+          "esp": "ActiveCampaign",
+          "count": 1,
+          "pct": 3.3
+        }
+      ]
+    }
+  ]
+}

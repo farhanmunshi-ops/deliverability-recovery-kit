@@ -1,0 +1,25 @@
+segment_type,segment,live_domains,spf_missing_pct,spf_ge_8_lookups_pct,spf_permerror_pct,dmarc_missing_pct,dmarc_none_pct,dmarc_enforced_pct,dmarc_no_rua_pct,mixed_3plus_esps_pct,bimi_pct,mta_sts_pct,any_auth_gap_pct
+overall,All Verified-Revenue Cohort ($50K+),1018,18.2,4.2,2.2,24.3,43.4,29.5,27.7,4.7,1.9,0.3,75.2
+revenue_tier,$50K–$250K,610,18,2.5,1.6,26.7,41.3,29,26.9,2.5,1.6,0.2,75.2
+revenue_tier,$250K–$1M,297,18.5,5.4,2.4,22.2,46.1,29.3,30,6.1,1.7,0.3,75.8
+revenue_tier,$1M+,111,18,10.8,4.5,16.2,47.7,32.4,26.1,13.5,3.6,0.9,73.9
+delivery_model,Coaching & education,483,17.6,3.9,2.5,22.8,44.3,29.4,30.8,5.4,1.9,0.4,76
+delivery_model,Done-for-you service,316,20.3,1.9,1.6,30.1,37.7,29.4,24.1,1.6,1.3,0.3,74.7
+delivery_model,"Software, product & access",106,15.1,13.2,2.8,16,46.2,35.8,22.6,11.3,3.8,0,67.9
+delivery_model,Mixed (DFY + coaching/product),58,17.2,3.4,3.4,17.2,53.4,29.3,29.3,6.9,1.7,0,77.6
+delivery_model,Leads & pay-per-result,55,18.2,3.6,0,27.3,52.7,18.2,29.1,1.8,1.8,0,83.6
+vertical,Marketing agency & DFY marketing,159,20.1,0.6,0.6,29.6,40.9,28.3,23.3,1.9,0.6,0.6,76.1
+vertical,General business coaching,133,19.5,1.5,3.8,21.8,44.4,28.6,36.1,3.8,2.3,0.8,78.2
+vertical,"Trading, crypto & prop firms",106,19.8,11.3,2.8,20.8,50,27.4,26.4,10.4,1.9,0,80.2
+vertical,E-commerce & Amazon programs,65,16.9,6.2,3.1,27.7,38.5,29.2,24.6,4.6,1.5,1.5,75.4
+vertical,Other / specialized,61,19.7,3.3,1.6,23,47.5,24.6,24.6,6.6,3.3,0,78.7
+vertical,"Health, fitness & clinics",58,10.3,6.9,6.9,22.4,41.4,32.8,20.7,8.6,1.7,0,69
+vertical,Real estate investing,56,17.9,0,3.6,28.6,39.3,26.8,28.6,3.6,1.8,0,76.8
+vertical,Local-service & insurance lead gen,56,17.9,3.6,0,28.6,48.2,23.2,26.8,1.8,1.8,0,80.4
+vertical,"AI, automation & software",49,14.3,4.1,0,16.3,36.7,44.9,24.5,6.1,4.1,0,55.1
+vertical,Creator monetization,45,35.6,4.4,0,17.8,57.8,22.2,37.8,4.4,0,0,86.7
+vertical,Credit repair & tradelines,43,16.3,7,2.3,48.8,25.6,25.6,18.6,0,2.3,0,81.4
+vertical,Business funding & credit,37,16.2,2.7,2.7,29.7,37.8,32.4,29.7,2.7,2.7,0,70.3
+vertical,Sales training & remote closing,37,16.2,2.7,5.4,27,40.5,27,24.3,2.7,0,0,78.4
+vertical,Agency training (SMMA / AI agency),31,9.7,0,0,9.7,58.1,32.3,45.2,3.2,0,0,71
+vertical,Mindset & life coaching,30,26.7,10,0,16.7,46.7,36.7,26.7,6.7,0,0,70
