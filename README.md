@@ -61,3 +61,14 @@ Browser utilities (zero signup, client-side parsing):
 ## License
 
 MIT
+
+## Live AI Agent & Protocol Endpoints
+
+Zero-authentication, read-only endpoints live on `https://deliverabilityrecovery.com` for DeliverabilityRecovery SPF/DMARC/DKIM & email deliverability benchmarks:
+
+| Protocol | Endpoint | Notes |
+|---|---|---|
+| **Remote MCP** (Streamable HTTP) | `https://deliverabilityrecovery.com/mcp` | JSON-RPC `initialize`, `tools/list`, `tools/call` (`/.well-known/mcp.json`) |
+| **Microsoft NLWeb v0.5** | `https://deliverabilityrecovery.com/ask?query=...` | Natural-language retrieval returning Schema.org JSON |
+| **Google A2A Agent Card** | `https://deliverabilityrecovery.com/.well-known/agent-card.json` | Machine-readable agent capabilities & skills |
+| **Edge Markdown** | `Accept: text/markdown` or `?format=md` | Clean token-counted markdown with `x-markdown-tokens` header |
